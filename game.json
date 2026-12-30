@@ -1,0 +1,25 @@
+{
+  "repo": "Battle4iOS",
+  "revision": "4ec63b44a43c45e5a6aaea58109ab4af5ad29ab0",
+  "title": "Battlefield 4",
+  "disc": "2",
+  "media": "48D23B6E",
+  "files": [
+    {
+      "path": "Default.xex",
+      "sha256": "0018cb3bb4d732556a513861def03f762a574910431881a47cc041a79e1c22b4"
+    },
+    {
+      "path": "BF.Splash.xex",
+      "sha256": "0c50d1d32bf8986506e8e0e30f8dc3fe0e98fce041f1992ad62010778b752773"
+    },
+    {
+      "path": "BF.Main.xex",
+      "sha256": "87434aafb1baefa60a3d10580db57253a108a55ba55ad283dc18153b53ac3254"
+    },
+    {
+      "path": "Engine.BuildInfo.xex",
+      "sha256": "1699547927bd3a68258ee958513a55ba517b782713f667abf94ddf0cabc59b6d"
+    }
+  ]
+}
